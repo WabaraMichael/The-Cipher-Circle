@@ -11,4 +11,6 @@ function getMonthName(number) {
     return months[number - 1];
   }
 }
+console.log(getMonthName(1));// january
+console.log(getMonthName(2));// february
 module.exports = getMonthName;
