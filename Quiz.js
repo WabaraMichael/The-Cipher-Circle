@@ -11,3 +11,4 @@ function getMonthName(number) {
     return months[number - 1];
   }
 }
+module.exports = getMonthName;
